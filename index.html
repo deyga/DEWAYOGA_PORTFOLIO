@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -192,12 +192,17 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
 .sname,.hname{touch-action:pan-y;-webkit-user-select:none;user-select:none}
 .sv{display:inline-block;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){.ch{transition:none}}
+/* gambar proyek (opsional) */
+.pshot{display:block;transition:transform .2s;box-shadow:0 18px 40px rgba(30,42,36,.22);background:#fff}
+.pshot-m{height:340px;width:auto;max-width:100%;object-fit:cover;object-position:top;border:6px solid #3a4a40;border-radius:26px}
+.pshot-w{width:100%;max-width:520px;max-height:340px;object-fit:cover;object-position:top;border:2px solid #3a4a40;border-radius:10px}
+.pscreen.has-shot>:not(.pshot){display:none}
 </style>
 </head>
 <body>
-<aside class="side" aria-label="Sidebar">
- <div class="sbrand"><p class="sname">Dewa Made Mahayoga</p><p class="srole">IT Student · Web &amp; Mobile Developer</p><p class="stag">I build real-world web and mobile apps, from interface to database.</p>
- <div class="snav" role="navigation" aria-label="Sections"><a href="#hero" data-s="hero"><i></i><span>Home</span></a><a href="#about" data-s="about"><i></i><span>About</span></a><a href="#skills" data-s="skills"><i></i><span>Skills</span></a><a href="#projects" data-s="projects"><i></i><span>Projects</span></a><a href="#certificates" data-s="certificates"><i></i><span>Certificates</span></a><a href="#contact" data-s="contact"><i></i><span>Contact</span></a></div></div>
+<aside class="side" aria-label="Panel samping">
+ <div class="sbrand"><p class="sname">Dewa Made Mahayoga</p><p class="srole">Mahasiswa TI · Web &amp; Mobile Developer</p><p class="stag">Saya membangun aplikasi web dan mobile yang nyata, dari antarmuka hingga basis data.</p>
+ <div class="snav" role="navigation" aria-label="Bagian halaman"><a href="#hero" data-s="hero"><i></i><span>Beranda</span></a><a href="#about" data-s="about"><i></i><span>Tentang</span></a><a href="#skills" data-s="skills"><i></i><span>Keahlian</span></a><a href="#projects" data-s="projects"><i></i><span>Proyek</span></a><a href="#certificates" data-s="certificates"><i></i><span>Sertifikat</span></a><a href="#contact" data-s="contact"><i></i><span>Kontak</span></a></div></div>
  <div class="ssocial"><a href="https://github.com/deyga" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5z"/></svg></a><a href="https://www.linkedin.com/in/dewa-made-mahayoga-028080321/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.400 20.500h-3.600v-5.600c0-1.300 0-3-1.800-3s-2.100 1.400-2.100 2.900v5.700H9.400V9h3.400v1.600c.5-.9 1.600-1.800 3.400-1.800 3.600 0 4.300 2.400 4.300 5.500zM5.300 7.400a2.100 2.100 0 1 1 0-4.100 2.100 2.100 0 0 1 0 4.100zM7.100 20.500H3.600V9h3.500z"/></svg></a><a href="mailto:yogam6754@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 5.500A1.500 1.500 0 0 1 3.500 4h17A1.500 1.500 0 0 1 22 5.500v13a1.500 1.500 0 0 1-1.500 1.500h-17A1.500 1.500 0 0 1 2 18.500zm2.400.5L12 12l7.600-6zm15.600 1.800-7.400 5.800a1 1 0 0 1-1.200 0L4 7.800v10.700h16z"/></svg></a></div>
 </aside>
 
@@ -208,20 +213,20 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
     <nav id="nav">
         <div class="logo">Dewa<span>.</span></div>
         <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#certificates">Certs</a>
-            <a href="#contact" class="nav-cta">Contact</a>
+            <a href="#about">Tentang</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#projects">Proyek</a>
+            <a href="#certificates">Sertifikat</a>
+            <a href="#contact" class="nav-cta">Kontak</a>
         </div>
         <div class="hbg" id="hbg" role="button" tabindex="0" aria-label="Menu" onclick="toggleMenu()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleMenu()}"><span></span><span></span><span></span></div>
     </nav>
     <div class="mmenu" id="mmenu">
-        <a href="#about" onclick="cm()">About</a>
-        <a href="#skills" onclick="cm()">Skills</a>
-        <a href="#projects" onclick="cm()">Projects</a>
-        <a href="#certificates" onclick="cm()">Certificates</a>
-        <a href="#contact" onclick="cm()">Contact</a>
+        <a href="#about" onclick="cm()">Tentang</a>
+        <a href="#skills" onclick="cm()">Keahlian</a>
+        <a href="#projects" onclick="cm()">Proyek</a>
+        <a href="#certificates" onclick="cm()">Sertifikat</a>
+        <a href="#contact" onclick="cm()">Kontak</a>
     </div>
 
     <!-- HERO -->
@@ -244,15 +249,15 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
             <div class="hero-grid">
                 <div>
                     <div class="avail" data-r>
-                        <div class="adot"></div>Available for work — Bali, Indonesia
+                        <div class="adot"></div>Terbuka untuk peluang kerja — Bali, Indonesia
                     </div>
                     <h1 class="hname" data-r="1">Dewa Made<br><span class="blue">Mahayoga</span></h1>
-                    <p class="hrole" data-r="2">IT Student &nbsp;·&nbsp; Web & Mobile Developer</p>
-                    <p class="hdesc" data-r="2">Building real-world web and mobile apps while studying Information Technology in Bali. I ship working products — from frontend to backend to database.</p>
+                    <p class="hrole" data-r="2">Mahasiswa TI &nbsp;·&nbsp; Web &amp; Mobile Developer</p>
+                    <p class="hdesc" data-r="2">Membangun aplikasi web dan mobile yang benar-benar dipakai, sambil menempuh studi Teknologi Informasi di Bali. Dari antarmuka, backend, hingga basis data — saya terbiasa membawa produk dari ide sampai berjalan.</p>
                     <div class="hbtns" data-r="3">
                         <a href="#projects" class="btn-dark">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                            View Projects
+                            Lihat Proyek
                         </a>
                         <a href="https://github.com/deyga" target="_blank" class="btn-line">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -260,9 +265,9 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
                         </a>
                     </div>
                     <div class="hstats" data-r="4">
-                        <div><div class="sn">3+</div><div class="sl">Projects Built</div></div>
-                        <div><div class="sn">4+</div><div class="sl">Tech Stacks</div></div>
-                        <div><div class="sn">Bali</div><div class="sl">Based In</div></div>
+                        <div><div class="sn">3+</div><div class="sl">Proyek Dibangun</div></div>
+                        <div><div class="sn">4+</div><div class="sl">Stack Teknologi</div></div>
+                        <div><div class="sn">Bali</div><div class="sl">Domisili</div></div>
                     </div>
                 </div>
 
@@ -282,35 +287,35 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
 <!-- ABOUT -->
     <section id="about">
         <div class="inner">
-            <div class="eyebrow" data-r>About Me</div>
-            <h2 class="stitle" data-r="1">Who I Am</h2>
+            <div class="eyebrow" data-r>Tentang Saya</div>
+            <h2 class="stitle" data-r="1">Siapa Saya</h2>
             <div class="about-grid">
                 <div data-r="2">
-                    <p class="ap">I'm <strong>Dewa Made Mahayoga</strong>, an active IT student based in <strong>Denpasar, Bali</strong>. I build web and mobile applications — from idea to working product.</p>
-                    <p class="ap">My focus is clean, maintainable code and interfaces that actually make sense to use. I work full stack: frontend, backend, and database.</p>
-                    <p class="ap">Actively looking for opportunities in Bali — full stack dev, mobile dev, or tech roles where I can grow and contribute from day one.</p>
+                    <p class="ap">Saya <strong>Dewa Made Mahayoga</strong>, mahasiswa Teknologi Informasi aktif yang berdomisili di <strong>Denpasar, Bali</strong>. Saya membangun aplikasi web dan mobile, dari ide hingga menjadi produk yang berjalan.</p>
+                    <p class="ap">Fokus saya pada kode yang rapi dan mudah dirawat, serta antarmuka yang benar-benar nyaman digunakan. Saya mengerjakan sisi full stack: frontend, backend, dan basis data.</p>
+                    <p class="ap">Saat ini saya aktif mencari kesempatan di Bali — sebagai full stack developer, mobile developer, atau peran teknologi lain tempat saya bisa berkembang dan langsung berkontribusi sejak hari pertama.</p>
                     <div class="about-tags">
-                        <span class="tag">AI-Savvy</span><span class="tag">Fast Learner</span>
-                        <span class="tag">Detail-Oriented</span><span class="tag">Self-Driven</span>
-                        <span class="tag">Bali-Based</span><span class="tag">Open to Work</span>
+                        <span class="tag">Melek AI</span><span class="tag">Cepat Belajar</span>
+                        <span class="tag">Teliti</span><span class="tag">Mandiri</span>
+                        <span class="tag">Berbasis di Bali</span><span class="tag">Terbuka untuk Kerja</span>
                     </div>
                 </div>
                 <div class="icard" data-r="3" data-reveal="right">
                     <div class="icrow">
                         <div class="icico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
-                        <div><div class="iclabel">Education</div><div class="icval">Information Technology (Active)</div></div>
+                        <div><div class="iclabel">Pendidikan</div><div class="icval">Teknologi Informasi (Aktif)</div></div>
                     </div>
                     <div class="icrow">
                         <div class="icico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-                        <div><div class="iclabel">Location</div><div class="icval">bali</div></div>
+                        <div><div class="iclabel">Lokasi</div><div class="icval">bali</div></div>
                     </div>
                     <div class="icrow">
                         <div class="icico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
-                        <div><div class="iclabel">Status</div><div class="icval g">● Open to Work</div></div>
+                        <div><div class="iclabel">Status</div><div class="icval g">● Terbuka untuk Kerja</div></div>
                     </div>
                     <div class="icrow">
                         <div class="icico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
-                        <div><div class="iclabel">Language</div><div class="icval">Indonesian (Native) · English</div></div>
+                        <div><div class="iclabel">Bahasa</div><div class="icval">Indonesia (Bahasa ibu) · Inggris</div></div>
                     </div>
                   <!--  
                     <div class="icrow">
@@ -326,9 +331,9 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
     <!-- SKILLS -->
     <section id="skills">
         <div class="inner">
-            <div class="eyebrow" data-r>Skills</div>
-            <h2 class="stitle" data-r="1">What I Work With</h2>
-            <p class="ssub" data-r="2">Technologies I use to build real products.</p>
+            <div class="eyebrow" data-r>Keahlian</div>
+            <h2 class="stitle" data-r="1">Teknologi Saya</h2>
+            <p class="ssub" data-r="2">Teknologi yang saya pakai untuk membangun produk nyata.</p>
             <div class="skills-grid">
                 <div class="skcard" data-r="2">
                     <div class="sk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
@@ -342,13 +347,13 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
                 </div>
                 <div class="skcard" data-r="4">
                     <div class="sk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
-                    <div class="sk-title">Backend & DB</div>
+                    <div class="sk-title">Backend & Data</div>
                     <div class="sk-tags"><span class="skt">Node.js</span><span class="skt">REST API</span><span class="skt">SQL</span><span class="skt">SQLite</span></div>
                 </div>
                 <div class="skcard" data-r="4">
                     <div class="sk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
-                    <div class="sk-title">Design</div>
-                    <div class="sk-tags"><span class="skt">UI/UX</span><span class="skt">Figma</span><span class="skt">Responsive</span><span class="skt">WordPress</span></div>
+                    <div class="sk-title">Desain</div>
+                    <div class="sk-tags"><span class="skt">UI/UX</span><span class="skt">Figma</span><span class="skt">Responsif</span><span class="skt">WordPress</span></div>
                 </div>
             </div>
         </div>
@@ -357,13 +362,13 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
     <!-- PROJECTS -->
     <section id="projects">
         <div class="inner">
-            <div class="eyebrow" data-r>Projects</div>
-            <h2 class="stitle" data-r="1">Things I've Built</h2>
-            <p class="ssub" data-r="2">Real projects, built from scratch — not tutorials.</p>
+            <div class="eyebrow" data-r>Proyek</div>
+            <h2 class="stitle" data-r="1">Yang Telah Saya Bangun</h2>
+            <p class="ssub" data-r="2">Proyek nyata yang dibangun dari nol, bukan sekadar mengikuti tutorial.</p>
             <div class="pjgrid">
 
                 <div class="pjcard" data-r="2">
-                    <div class="pscreen">
+                    <div class="pscreen"><img class="pshot pshot-m" src="/asset/proyek-jejakcuan.png" alt="Tampilan aplikasi JejakCuan" loading="lazy" onload="this.parentElement.classList.add('has-shot')" onerror="this.remove()">
                         <div class="ph">
                             <div class="ph-n"></div>
                             <div class="ph-s">
@@ -377,21 +382,21 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
                         </div>
                     </div>
                     <div class="pbody">
-                        <div class="pkind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>Mobile App</div>
+                        <div class="pkind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>Aplikasi Mobile</div>
                         <div class="pname">JejakCuan</div>
-                        <div class="pdesc">Personal finance tracker — income, expenses, savings targets, bill reminders. Fully offline.</div>
-                        <div class="pprob"><b>Problem solved:</b> No simple offline app for daily financial tracking for Indonesian workers.</div>
+                        <div class="pdesc">Pencatat keuangan pribadi — pemasukan, pengeluaran, target tabungan, dan pengingat tagihan. Berjalan sepenuhnya offline.</div>
+                        <div class="pprob"><b>Masalah yang diselesaikan:</b> Belum ada aplikasi offline yang sederhana untuk mencatat keuangan harian para pekerja di Indonesia.</div>
                         <div class="pstack"><span class="ps">React Native</span><span class="ps">Expo SDK 54</span><span class="ps">SQLite</span><span class="ps">AppContext</span><span class="ps">EXPO CLI</span></div>
                         <div class="plinks">
                             <a href="https://portfolio-dewayoga.my.canva.site/" target="_blank" class="pl">
-                                Project page
+                                Halaman Proyek
                             </a>
                         </div>
                     </div>
                 </div>
 
                 <div class="pjcard" data-r="3">
-                    <div class="pscreen">
+                    <div class="pscreen"><img class="pshot pshot-w" src="/asset/proyek-dashboard.png" alt="Tampilan Dashboard Keuangan Toko" loading="lazy" onload="this.parentElement.classList.add('has-shot')" onerror="this.remove()">
                         <div class="lp">
                             <div class="lp-b"><div class="lp-d" style="background:#ff5f57"></div><div class="lp-d" style="background:#febc2e"></div><div class="lp-d" style="background:#28c840"></div></div>
                             <div class="lp-s">
@@ -407,10 +412,10 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
                         </div>
                     </div>
                     <div class="pbody">
-                        <div class="pkind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>Web App</div>
+                        <div class="pkind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>Aplikasi Web</div>
                         <div class="pname">Dashboard Keuangan Toko</div>
-                        <div class="pdesc">Interactive dashboard with dynamic charts, filters, and visual reports. Industry project.</div>
-                        <div class="pprob"><b>Problem solved:</b> Raw spreadsheet data turned into filterable visual reports at a glance.</div>
+                        <div class="pdesc">Dasbor interaktif dengan grafik dinamis, filter, dan laporan visual. Proyek berbasis kebutuhan industri.</div>
+                        <div class="pprob"><b>Masalah yang diselesaikan:</b> Data mentah spreadsheet diubah menjadi laporan visual yang bisa difilter dan terbaca sekilas.</div>
                         <div class="pstack"><span class="ps">React</span><span class="ps">Chart.js</span><span class="ps">JavaScript</span><span class="ps">CSS3</span><span class="ps">tailwind</span><span class="ps">Laravel</span><span class="ps">MySQL</span><span class="ps">PHP</span></div>
                         <div class="plinks">
                             <a href="https://github.com/deyga/project-sistem-keuangan-toko" target="_blank" class="pl">
@@ -424,7 +429,7 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
                 </div>
 
                 <div class="pjcard" data-r="4">
-                    <div class="pscreen">
+                    <div class="pscreen"><img class="pshot pshot-w" src="/asset/proyek-companyprofile.png" alt="Tampilan website Company Profile" loading="lazy" onload="this.parentElement.classList.add('has-shot')" onerror="this.remove()">
                         <div class="lp">
                             <div class="lp-b"><div class="lp-d" style="background:#ff5f57"></div><div class="lp-d" style="background:#febc2e"></div><div class="lp-d" style="background:#28c840"></div></div>
                             <div class="lp-s">
@@ -441,9 +446,9 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
                     <div class="pbody">
                         <div class="pkind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>Website</div>
                         <div class="pname">Company Profile</div>
-                        <div class="pdesc">Responsive company profile website with pages, SEO, and a clean layout a non-technical owner can manage.</div>
-                        <div class="pprob"><b>Problem solved:</b> Business with no online presence — delivered a professional, self-manageable site.</div>
-                        <div class="pstack"><span class="ps">WordPress</span><span class="ps">CSS</span><span class="ps">SEO</span><span class="ps">Responsive</span></div>
+                        <div class="pdesc">Website company profile yang responsif, dengan beberapa halaman, SEO, dan tata letak bersih yang bisa dikelola sendiri oleh pemilik non-teknis.</div>
+                        <div class="pprob"><b>Masalah yang diselesaikan:</b> Bisnis yang belum punya kehadiran online — dibuatkan situs profesional yang bisa dikelola sendiri.</div>
+                        <div class="pstack"><span class="ps">WordPress</span><span class="ps">CSS</span><span class="ps">SEO</span><span class="ps">Responsif</span></div>
                         <div class="plinks">
                             <!-- ISI LINK DEMO DI href BERIKUT -->
 <a href="#" target="_blank" rel="noopener" class="pl">Demo</a>
@@ -458,9 +463,9 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
     <!-- CERTIFICATES -->
     <section id="certificates">
         <div class="inner">
-            <div class="eyebrow" data-r>Certificates</div>
-            <h2 class="stitle" data-r="1">Credentials</h2>
-            <p class="ssub" data-r="2">Courses and certifications completed.</p>
+            <div class="eyebrow" data-r>Sertifikat</div>
+            <h2 class="stitle" data-r="1">Kredensial</h2>
+            <p class="ssub" data-r="2">Kursus dan sertifikasi yang telah diselesaikan.</p>
             <div class="cgrid" data-r="3">
                <!-- <div class="cempty"> 
                     <h4>Add Your Certificates Here</h4>
@@ -471,7 +476,7 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
                  <!-- Sertifikat 1 -->
             <a href="https://drive.google.com/file/d/1wz2sYVbh6wRUKN4mCNmlfO6Z95C0yf5H/view?usp=sharing" target="_blank" class="cert cert-link">
                 <div class="cico">
-                    <img src="/asset/sertifikat1.png" alt="Certificate 1" style="width:250px; height:250px; object-fit: contain;" />
+                    <img src="/asset/sertifikat1.png" alt="Sertifikat Pemrograman dengan Python (Dicoding)" style="width:250px; height:250px; object-fit: contain;" />
                 </div>
                 <div>
                     <div class="cfrom">DICODING</div>
@@ -483,7 +488,7 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
             <!-- Sertifikat 2 -->
             <a href="https://drive.google.com/file/d/1k0SfM6wH-9Pr1JUr2blYXKE88HffbV0I/view?usp=drive_link" target="_blank" class="cert cert-link">
                 <div class="cico">
-                    <img src="/asset/sertifikat2.jpeg" alt="Certificate 2" style="width:250px; height:250px; object-fit: contain;" />
+                    <img src="/asset/sertifikat2.jpeg" alt="Sertifikat Fullstack Web Development (Udemy)" style="width:250px; height:250px; object-fit: contain;" />
                 </div>
                 <div>
                     <div class="cfrom">Udemy</div>
@@ -495,7 +500,7 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
             <!-- Sertifikat 3 -->
             <a href="https://drive.google.com/file/d/1AMhu-1OJlCc_BNaLufzKuJKUve8Uu139/view?usp=sharing" target="_blank" class="cert cert-link">
                 <div class="cico">
-                    <img src="/asset/sertifikat3.png" alt="Certificate 3" style="width:250px; height:250px; object-fit: contain;" />
+                    <img src="/asset/sertifikat3.png" alt="Sertifikat SQL (Dicoding)" style="width:250px; height:250px; object-fit: contain;" />
                 </div>
                 <div>
                     <div class="cfrom">DICODING</div>
@@ -507,7 +512,7 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
             <!-- Sertifikat 4 -->
             <a href="https://drive.google.com/file/d/1SoB6_ZP9Nbusx7q8R2UrXTQBe8iiSKTL/view?usp=sharing" target="_blank" class="cert cert-link">
                 <div class="cico">
-                    <img src="/asset/sertifikat4.png" alt="Certificate 4" style="width:250px; height:250px; object-fit: contain;" />
+                    <img src="/asset/sertifikat4.png" alt="Sertifikat Belajar Data Science (Dicoding)" style="width:250px; height:250px; object-fit: contain;" />
                 </div>
                 <div>
                     <div class="cfrom">DICODING</div>
@@ -519,7 +524,7 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
             <!-- Sertifikat 5 -->
             <a href="https://drive.google.com/file/d/1c5D0wY_acaVuAqOFT1vddSNcNvyWKGEC/view?usp=sharing" target="_blank" class="cert cert-link">
                 <div class="cico">
-                    <img src="/asset/sertifikat5.png" alt="Certificate 5" style="width:250px; height:300px; object-fit: contain;" />
+                    <img src="/asset/sertifikat5.png" alt="Sertifikat Belajar Dasar AI (Dicoding)" style="width:250px; height:300px; object-fit: contain;" />
                 </div>
                 <div>
                     <div class="cfrom">DICODING</div>
@@ -543,8 +548,8 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
     <!-- CONTACT -->
     <section id="contact">
         <div class="inner">
-            <div class="eyebrow" data-r>Contact</div>
-            <h2 class="stitle" data-r="1">Let's Work Together</h2>
+            <div class="eyebrow" data-r>Kontak</div>
+            <h2 class="stitle" data-r="1">Mari Bekerja Sama</h2>
             <div class="cgrid2">
                 <div class="clinks" data-r="2">
                     <a href="mailto:yogam6754@gmail.com" class="cl">
@@ -564,20 +569,20 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
                     </a>
                 </div>
                 <div class="cbox" data-r="3" data-reveal="scale">
-                    <h3>Open to work in <span>Bali</span> 🌴</h3>
-                    <p>Looking for a full stack dev, mobile developer, or tech-savvy admin? Available on-site in Denpasar,and remote too.</p>
+                    <h3>Terbuka untuk bekerja di <span>Bali</span> 🌴</h3>
+                    <p>Mencari full stack developer, mobile developer, atau admin yang melek teknologi? Saya siap bekerja langsung di Denpasar maupun secara remote.</p>
                     <a href="mailto:yogam6754@gmail.com" class="btn-dark" style="background:#fff;color:var(--ink);">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                        Send Message
+                        Kirim Pesan
                     </a>
-<button type="button" class="copy" id="copy">Copy email</button>
+<button type="button" class="copy" id="copy">Salin email</button>
                 </div>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>Built with HTML · CSS · JS &nbsp;·&nbsp; Deployed on <span>Vercel</span> &nbsp;·&nbsp; © 2026 <span>Dewa Made Mahayoga</span></p>
+        <p>Dibuat dengan HTML · CSS · JS &nbsp;·&nbsp; Di-deploy di <span>Vercel</span> &nbsp;·&nbsp; © 2026 <span>Dewa Made Mahayoga</span></p>
     </footer>
 
     <script>
@@ -796,7 +801,7 @@ a:focus-visible,button:focus-visible,.hbg:focus-visible,.snav a:focus-visible,.s
     </script>
 <script>
 document.getElementById('copy').onclick=async e=>{
-  try{await navigator.clipboard.writeText('yogam6754@gmail.com');e.target.textContent='Email copied'}
+  try{await navigator.clipboard.writeText('yogam6754@gmail.com');e.target.textContent='Email tersalin'}
   catch{e.target.textContent='yogam6754@gmail.com'}
 };
 if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)
@@ -909,7 +914,7 @@ document.querySelectorAll('.pscreen').forEach(box=>{
   if(box&&stats.length){
     document.fonts?.ready.then(()=>stats.forEach(it=>{it.el.style.minWidth=it.sv.getBoundingClientRect().width+'px'}));
     new IntersectionObserver(es=>{const was=visible;visible=es[0].isIntersecting;if(visible&&!was)play()},{threshold:.6}).observe(box);
-    setInterval(play,10000);
+    setInterval(play,30000);
   }
 })();
 </script>
